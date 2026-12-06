@@ -27,18 +27,6 @@ Welcome to my GitHub portfolio! I am passionate about programming, data analytic
 
 ---
 
-## 💼 Professional Experience
-
-**Quality Analyst (QA) — Chargeback Gurus**
-
-- Chargeback transaction reconciliation and data validation.
-- Dispute reason code and documentation reviews.
-- Process automation using Excel Power Query and VBA macros.
-- JSON data cleaning and transformation.
-- Nominated for the Extra Miler Award.
-
----
-
 ## 📂 Portfolio Highlights
 
 - Professional Introduction
