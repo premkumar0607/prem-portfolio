@@ -2,15 +2,15 @@
 
 ### Data Analyst | Python Developer | AI & Machine Learning Enthusiast
 
-Welcome to my GitHub portfolio! I'm passionate about working with data, developing intelligent solutions, automating workflows, and transforming raw data into meaningful insights.
+Welcome to my GitHub portfolio! I'm passionate about data analytics, Python development, automation, and building intelligent solutions that solve real-world problems.
 
-I use technology and analytical thinking to solve real-world problems through data analytics, programming, and machine learning.
+I enjoy transforming raw data into meaningful insights and developing practical, technology-driven solutions.
 
 ---
 
 ## 🌐 Connect With My Portfolio
 
-\<p align="center">   \<a href="[https://premkumar0607.github.io/prem-portfolio/](https://premkumar0607.github.io/prem-portfolio/)">     \<img src="[https://img.shields.io/badge/🌐\_VISIT_MY_PORTFOLIO-4F46E5?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-4F46E5?style=for-the-badge\&logoColor=white)" alt="Portfolio Website"/>   \</a>   \<a href="[https://github.com/premkumar0607](https://github.com/premkumar0607)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://premkumar0607.github.io/prem-portfolio/](https://premkumar0607.github.io/prem-portfolio/)">     \<img src="[https://img.shields.io/badge/VISIT_MY_PORTFOLIO-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/VISIT_MY_PORTFOLIO-4F46E5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Visit Portfolio">   \</a>   \<a href="[https://github.com/premkumar0607](https://github.com/premkumar0607)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \</a> \</p>
 
 ---
 
@@ -27,19 +27,30 @@ I use technology and analytical thinking to solve real-world problems through da
 
 ---
 
+## 💼 Professional Experience
+
+**Quality Analyst (QA) — Chargeback Gurus**
+
+- Chargeback transaction reconciliation and data validation.
+- Dispute reason code and documentation reviews.
+- Process automation using Excel Power Query and VBA macros.
+- JSON data cleaning and transformation.
+- Nominated for the Extra Miler Award.
+
+---
+
 ## 📂 Portfolio Highlights
 
-- **Professional Experience** – My work experience, responsibilities, and achievements.
-- **Technical Skills** – Programming, analytics, automation, and development technologies.
-- **Projects** – Practical projects demonstrating my technical knowledge and problem-solving abilities.
-- **Education** – Academic background and qualifications.
-- **Contact** – Ways to connect with me professionally.
+- **About Me** – Professional introduction and career journey.
+- **Technical Skills** – Programming, analytics, automation, and development.
+- **Experience** – Professional experience and achievements.
+- **Projects** – Practical projects and technical implementations.
+- **Education** – Academic background.
+- **Contact** – Professional networking and communication.
 
 ---
 
 ## 💻 Run This Project Locally
-
-Follow these steps to run my portfolio on your local machine.
 
 **1. Clone the repository**
 
@@ -75,8 +86,6 @@ http://localhost:5173
 
 ## 🚀 Production Build
 
-To generate the production-ready build:
-
 ```bash
 npm run build
 ```
@@ -85,8 +94,18 @@ npm run build
 
 ## 📬 Let's Connect
 
-\<p>   \<a href="[https://github.com/premkumar0607](https://github.com/premkumar0607)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://premkumar0607.github.io/prem-portfolio/](https://premkumar0607.github.io/prem-portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a> \</p>
+- 🐙 **GitHub:** [premkumar0607](https://github.com/premkumar0607)
+- 🌐 **Portfolio:** [Visit My Website](https://premkumar0607.github.io/prem-portfolio/)
 
 ---
 
-\<p align="center">   ⭐ \<b>Thank you for visiting my GitHub profile and portfolio!\</b>   \<br/>   \<i>Building, learning, and growing through technology.\</i>   \<br/>\<br/>   \<b>Made with ❤️ by Prem Kumar\</b> \</p>
+\<p align="center">
+&#x20; ⭐ Thank you for visiting my GitHub portfolio!
+
+&#x20; \<br>
+&#x20; Building, learning, and growing through technology.
+
+\<br>\<br>
+**Made with ❤️ by Prem Kumar**
+
+\</p>
