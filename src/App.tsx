@@ -696,213 +696,217 @@ function App() {
         </div>
       </section>
 
-      {/* Skills Section */}
-      <section id="skills" className="py-24 bg-gradient-to-b from-slate-50 via-indigo-50/35 to-white bg-grid-soft relative overflow-hidden">
-        <div className="absolute top-24 left-10 w-72 h-72 bg-indigo-300/20 rounded-full blur-3xl animate-blob pointer-events-none"></div>
-        <div className="absolute bottom-16 right-10 w-72 h-72 bg-purple-300/20 rounded-full blur-3xl animate-blob animation-delay-2000 pointer-events-none"></div>
 
-        <div className="container mx-auto px-4 relative z-10 max-w-7xl">
+    
+      {/* Technical Skills Section */}
+      <section
+        id="skills"
+        className="py-24 bg-gradient-to-b from-slate-50 via-indigo-50/40 to-white bg-grid-soft relative overflow-hidden"
+      >
+        <div className="absolute top-20 left-0 w-80 h-80 bg-indigo-300/20 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-10 right-0 w-80 h-80 bg-purple-300/20 rounded-full blur-3xl pointer-events-none" />
+
+        <div className="container mx-auto px-4 max-w-6xl relative z-10">
+
+          {/* Heading */}
           <Reveal>
-            <div className="max-w-3xl mx-auto text-center mb-16 flex flex-col items-center">
-              <span className="bg-indigo-100 text-indigo-800 px-4 py-1 rounded-full text-sm font-medium mb-4 shadow-sm">
+            <div className="text-center mb-16 flex flex-col items-center">
+              <span className="bg-indigo-100 text-indigo-800 px-4 py-1.5 rounded-full text-sm font-semibold mb-5">
                 What I Know
               </span>
-              <h2 className="text-4xl font-bold text-gray-800 relative inline-block">
+
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-800 relative">
                 Technical Skills
-                <span className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full"></span>
+                <span className="absolute -bottom-3 left-0 right-0 h-1 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full" />
               </h2>
+
+              <p className="mt-8 text-gray-500 max-w-2xl leading-relaxed">
+                Technologies, libraries and tools I use to build intelligent
+                applications, analyze data and develop AI-powered solutions.
+              </p>
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {/* Languages */}
-            <Reveal delay={0}>
-              <TiltCard intensity={7} className="rounded-2xl h-full">
-                <div className="bg-white/90 backdrop-blur-md p-7 rounded-2xl shadow-xl border border-indigo-100 hover:shadow-2xl transition-all duration-300 h-full">
-                  <div className="inline-flex items-center justify-center p-3.5 bg-indigo-100 rounded-2xl mb-5 text-indigo-600 shadow-inner">
-                    <Code2 size={28} />
-                  </div>
-                  <h3 className="text-xl font-bold mb-5 text-indigo-600">Languages</h3>
-                  <ul className="space-y-3">
-                    {[
-                      {
-                        name: 'Python',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
-                      },
-                      {
-                        name: 'SQL',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg',
-                      },
-                      {
-                        name: 'Java',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg',
-                      },
-                    ].map((skill) => (
-                      <li
-                        key={skill.name}
-                        className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50/90 hover:bg-indigo-50/80 border border-slate-100 hover:border-indigo-200 hover:translate-x-1 transition-all duration-200"
-                      >
-                        <img src={skill.icon} alt={skill.name} className="w-6 h-6 object-contain flex-shrink-0" />
-                        <span className="font-medium text-gray-700">{skill.name}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </TiltCard>
-            </Reveal>
+          {/* Reusable Skill Badge */}
+          {/*
+            Each skill has its own technology logo.
+            Generic icons are used for concepts without official logos.
+          */}
 
-            {/* Libraries / Frameworks */}
-            <Reveal delay={90}>
-              <TiltCard intensity={7} className="rounded-2xl h-full">
-                <div className="bg-white/90 backdrop-blur-md p-7 rounded-2xl shadow-xl border border-purple-100 hover:shadow-2xl transition-all duration-300 h-full">
-                  <div className="inline-flex items-center justify-center p-3.5 bg-purple-100 rounded-2xl mb-5 text-purple-600 shadow-inner">
-                    <Layers size={28} />
-                  </div>
-                  <h3 className="text-xl font-bold mb-5 text-purple-600">Libraries & Frameworks</h3>
-                  <div className="flex flex-wrap gap-2.5">
-                    {[
-                      {
-                        name: 'NumPy',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg',
-                      },
-                      {
-                        name: 'Pandas',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg',
-                      },
-                      {
-                        name: 'Matplotlib',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg',
-                      },
-                      {
-                        name: 'Seaborn',
-                        icon: 'https://seaborn.pydata.org/_images/logo-mark-lightbg.svg',
-                      },
-                      {
-                        name: 'Scikit-learn',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg',
-                      },
-                      {
-                        name: 'Streamlit',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg',
-                      },
-                      {
-                        name: 'Flask',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg',
-                      },
-                      {
-                        name: 'OpenCV',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg',
-                      },
-                      {
-                        name: 'MediaPipe',
-                        icon: 'https://cdn.simpleicons.org/mediapipe/0097A7',
-                      },
-                    ].map((skill) => (
-                      <span
-                        key={skill.name}
-                        className="inline-flex items-center gap-2 bg-purple-50/80 hover:bg-purple-100 text-purple-900 border border-purple-100 hover:border-purple-300 hover:scale-105 px-3 py-1.5 rounded-xl text-sm font-medium transition-all duration-200"
-                      >
-                        <img src={skill.icon} alt={skill.name} className="w-4 h-4 object-contain flex-shrink-0" />
-                        <span>{skill.name}</span>
-                      </span>
-                    ))}
+          {(() => {
+            const skillGroups = [
+              {
+                number: '01',
+                title: 'Languages & Databases',
+                subtitle: 'Programming and data storage',
+                icon: <Code2 size={25} />,
+                color: 'indigo',
+                skills: [
+                  ['Python', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg'],
+                  ['SQL', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg'],
+                  ['MySQL', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg'],
+                  ['MongoDB', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg'],
+                ],
+              },
+              {
+                number: '02',
+                title: 'Data Analytics & BI',
+                subtitle: 'Data analysis and visualization',
+                icon: <BarChart3 size={25} />,
+                color: 'purple',
+                skills: [
+                  ['Pandas', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg'],
+                  ['NumPy', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg'],
+                  ['Matplotlib', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg'],
+                  ['Seaborn', 'https://cdn.simpleicons.org/seaborn'],
+                  ['Power BI', 'https://cdn.simpleicons.org/powerbi'],
+                  ['Microsoft Excel', 'https://cdn.simpleicons.org/microsoftexcel'],
+                  ['Power Query', 'https://cdn.simpleicons.org/microsoftpowerbi'],
+                  ['VBA Macros', ''],
+                  ['EDA', ''],
+                  ['ETL', ''],
+                  ['A/B Testing', ''],
+                ],
+              },
+              {
+                number: '03',
+                title: 'Machine Learning & Deep Learning',
+                subtitle: 'Model development and intelligent systems',
+                icon: <Layers size={25} />,
+                color: 'indigo',
+                skills: [
+                  ['Scikit-learn', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg'],
+                  ['XGBoost', 'https://cdn.simpleicons.org/xgboost'],
+                  ['LightGBM', 'https://cdn.simpleicons.org/lightgbm'],
+                  ['PyTorch', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg'],
+                  ['TensorFlow', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg'],
+                  ['Transformers (LoRA)', 'https://cdn.simpleicons.org/huggingface'],
+                  ['Feature Engineering', ''],
+                  ['NLP', ''],
+                  ['OpenCV', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg'],
+                  ['MediaPipe', 'https://cdn.simpleicons.org/mediapipe'],
+                  ['DeepFace', ''],
+                ],
+              },
+              {
+                number: '04',
+                title: 'Generative AI & Agentic AI',
+                subtitle: 'LLMs, RAG and AI automation',
+                icon: <Workflow size={25} />,
+                color: 'purple',
+                skills: [
+                  ['LangChain', 'https://cdn.simpleicons.org/langchain'],
+                  ['LangGraph', 'https://cdn.simpleicons.org/langchain'],
+                  ['CrewAI', ''],
+                  ['RAG', ''],
+                  ['FAISS', ''],
+                  ['ChromaDB', 'https://cdn.simpleicons.org/chroma'],
+                  ['Pinecone', 'https://cdn.simpleicons.org/pinecone'],
+                  ['Ollama', 'https://cdn.simpleicons.org/ollama'],
+                  ['Hugging Face', 'https://cdn.simpleicons.org/huggingface'],
+                  ['Prompt Engineering', ''],
+                  ['LangSmith', 'https://cdn.simpleicons.org/langchain'],
+                ],
+              },
+              {
+                number: '05',
+                title: 'Frameworks & Developer Tools',
+                subtitle: 'Application development and environments',
+                icon: <Wrench size={25} />,
+                color: 'indigo',
+                skills: [
+                  ['Flask', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg'],
+                  ['FastAPI', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg'],
+                  ['REST APIs', ''],
+                  ['Streamlit', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg'],
+                  ['Docker', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg'],
+                  ['Git', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg'],
+                  ['GitHub', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg'],
+                  ['Linux', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg'],
+                  ['Jupyter Notebook', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg'],
+                  ['VS Code', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg'],
+                  ['Anaconda Navigator', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg'],
+                  ['Google Colab', 'https://cdn.simpleicons.org/googlecolab'],
+                ],
+              },
+            ] as const;
 
-                    <span className="inline-flex items-center gap-2 bg-purple-50/80 hover:bg-purple-100 text-purple-900 border border-purple-100 hover:border-purple-300 hover:scale-105 px-3 py-1.5 rounded-xl text-sm font-medium transition-all duration-200">
-                      <AppWindow size={16} className="text-purple-600 flex-shrink-0" />
-                      <span>tkinter</span>
-                    </span>
-                  </div>
-                </div>
-              </TiltCard>
-            </Reveal>
+            return (
+              <div className="max-w-5xl mx-auto border-t border-indigo-100">
+                {skillGroups.map((group, index) => (
+                  <Reveal key={group.number} delay={index * 80}>
+                    <div className="grid grid-cols-1 md:grid-cols-[280px_1fr] gap-6 md:gap-12 py-9 border-b border-indigo-100 group">
 
-            {/* Developer Tools */}
-            <Reveal delay={180}>
-              <TiltCard intensity={7} className="rounded-2xl h-full">
-                <div className="bg-white/90 backdrop-blur-md p-7 rounded-2xl shadow-xl border border-indigo-100 hover:shadow-2xl transition-all duration-300 h-full">
-                  <div className="inline-flex items-center justify-center p-3.5 bg-indigo-100 rounded-2xl mb-5 text-indigo-600 shadow-inner">
-                    <Wrench size={28} />
-                  </div>
-                  <h3 className="text-xl font-bold mb-5 text-indigo-600">Developer Tools</h3>
-                  <ul className="space-y-3">
-                    {[
-                      {
-                        name: 'Google Colab',
-                        icon: 'https://cdn.simpleicons.org/googlecolab/F9AB00',
-                      },
-                      {
-                        name: 'Jupyter Notebook',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg',
-                      },
-                      {
-                        name: 'VS Code',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg',
-                      },
-                      {
-                        name: 'Git',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg',
-                      },
-                      {
-                        name: 'Linux',
-                        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg',
-                      },
-                    ].map((skill) => (
-                      <li
-                        key={skill.name}
-                        className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50/90 hover:bg-indigo-50/80 border border-slate-100 hover:border-indigo-200 hover:translate-x-1 transition-all duration-200"
-                      >
-                        <img src={skill.icon} alt={skill.name} className="w-6 h-6 object-contain flex-shrink-0" />
-                        <span className="font-medium text-gray-700">{skill.name}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </TiltCard>
-            </Reveal>
+                      {/* Category */}
+                      <div className="flex items-start gap-4">
+                        <div className="flex flex-col items-center gap-2">
+                          <span className={`text-sm font-bold ${group.color === 'purple' ? 'text-purple-400' : 'text-indigo-400'}`}>
+                            {group.number}
+                          </span>
 
-            {/* Data Analytics */}
-            <Reveal delay={270}>
-              <TiltCard intensity={7} className="rounded-2xl h-full">
-                <div className="bg-white/90 backdrop-blur-md p-7 rounded-2xl shadow-xl border border-purple-100 hover:shadow-2xl transition-all duration-300 h-full">
-                  <div className="inline-flex items-center justify-center p-3.5 bg-purple-100 rounded-2xl mb-5 text-purple-600 shadow-inner">
-                    <BarChart3 size={28} />
-                  </div>
-                  <h3 className="text-xl font-bold mb-5 text-purple-600">Data Analytics</h3>
-                  <ul className="space-y-3">
-                    <li className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50/90 hover:bg-purple-50/80 border border-slate-100 hover:border-purple-200 hover:translate-x-1 transition-all duration-200">
-                      <img
-                        src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png"
-                        alt="Microsoft Excel"
-                        className="w-6 h-6 object-contain flex-shrink-0"
-                      />
-                      <span className="font-medium text-gray-700">Microsoft Excel</span>
-                    </li>
+                          <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${group.color === 'purple' ? 'bg-purple-100 text-purple-600' : 'bg-indigo-100 text-indigo-600'} group-hover:scale-110 transition-transform duration-300`}>
+                            {group.icon}
+                          </div>
+                        </div>
 
-                    <li className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50/90 hover:bg-purple-50/80 border border-slate-100 hover:border-purple-200 hover:translate-x-1 transition-all duration-200">
-                      <Workflow size={22} className="text-emerald-600 flex-shrink-0" />
-                      <span className="font-medium text-gray-700">Power Query</span>
-                    </li>
+                        <div className="pt-1">
+                          <h3 className={`text-xl font-bold text-gray-800 transition-colors ${group.color === 'purple' ? 'group-hover:text-purple-600' : 'group-hover:text-indigo-600'}`}>
+                            {group.title}
+                          </h3>
 
-                    <li className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50/90 hover:bg-purple-50/80 border border-slate-100 hover:border-purple-200 hover:translate-x-1 transition-all duration-200">
-                      <FileCode2 size={22} className="text-indigo-600 flex-shrink-0" />
-                      <span className="font-medium text-gray-700">VBA Macros</span>
-                    </li>
+                          <p className="text-sm text-gray-400 mt-2">
+                            {group.subtitle}
+                          </p>
+                        </div>
+                      </div>
 
-                    <li className="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50/90 hover:bg-purple-50/80 border border-slate-100 hover:border-purple-200 hover:translate-x-1 transition-all duration-200">
-                      <img
-                        src="https://img.icons8.com/color/48/power-bi.png"
-                        alt="Power BI"
-                        className="w-6 h-6 object-contain flex-shrink-0"
-                      />
-                      <span className="font-medium text-gray-700">Power BI</span>
-                    </li>
-                  </ul>
-                </div>
-              </TiltCard>
-            </Reveal>
-          </div>
+                      {/* Skill Badges with Icons */}
+                      <div className="flex flex-wrap items-center gap-3 content-center">
+                        {group.skills.map(([name, image]) => (
+                          <span
+                            key={name}
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-indigo-100 text-gray-700 text-sm font-medium shadow-sm hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-300 hover:-translate-y-1 hover:shadow-md transition-all duration-200"
+                          >
+                            {image ? (
+                              <img
+                                src={image}
+                                alt=""
+                                loading="lazy"
+                                className="w-5 h-5 object-contain flex-shrink-0"
+                                onError={(e) => {
+                                  e.currentTarget.style.display = 'none';
+                                }}
+                              />
+                            ) : (
+                              <Code2
+                                size={16}
+                                className="text-indigo-500 flex-shrink-0"
+                              />
+                            )}
+
+                            {name}
+                          </span>
+                        ))}
+                      </div>
+
+                    </div>
+                  </Reveal>
+                ))}
+              </div>
+            );
+          })()}
+
+          {/* Bottom Note */}
+          <Reveal delay={400}>
+            <p className="text-center text-gray-400 text-sm mt-10">
+              Always learning. Always building. Always exploring new technologies.
+            </p>
+          </Reveal>
+
         </div>
       </section>
+
+
 
       {/* Experience Section */}
       <section id="experience" className="py-24 bg-white bg-dot-pattern relative overflow-hidden">
